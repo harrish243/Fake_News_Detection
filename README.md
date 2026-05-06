@@ -42,7 +42,6 @@ LIAR: A BENCHMARK DATASET FOR FAKE NEWS DETECTION
 William Yang Wang, "Liar, Liar Pants on Fire": A New Benchmark Dataset for Fake News Detection, to appear in Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (ACL 2017), short paper, Vancouver, BC, Canada, July 30-August 4, ACL.
 
 the original dataset contained 13 variables/columns for train, test and validation sets as follows:
-
 * Column 1: the ID of the statement ([ID].json).
 * Column 2: the label. (Label class contains: True, Mostly-true, Half-true, Barely-true, FALSE, Pants-fire)
 * Column 3: the statement.
